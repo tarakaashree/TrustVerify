@@ -1,0 +1,34 @@
+
+# Android Studio
+*.iml
+.idea/
+.DS_Store
+
+# Gradle
+.gradle/
+.kotlin/
+build/
+**/build/
+
+# Android local configuration
+local.properties
+.cxx/
+.externalNativeBuild/
+captures/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Signing credentials
+*.jks
+*.keystore
+debug.keystore
+
+# Logs
+*.log
+
+# IDE
+.vscode/*
+!.vscode/settings.json

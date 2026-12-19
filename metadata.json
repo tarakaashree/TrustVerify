@@ -1,0 +1,7 @@
+{
+  "name": "TrustVerify",
+  "description": "Privacy-First Agentic Document Verification with deterministic risk engine, computer vision quality checks, OCR, layout & tamper analysis, and guest session lifecycle.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
